@@ -28,12 +28,5 @@ Admins can manage menu, orders, and users easily.
 - Password hashing (bcrypt)  
 - Helmet, CORS & rate limiting  
 
----
-
-## 🛠️ Setup Guide
-
-1. **Clone the project**
-   ```bash
-   cd "a:\codes\restaurant web"
 ## 👨‍💻 Author  
 **Ashish Shakya** — Built with ❤️ using the MERN Stack
